@@ -1,125 +1,93 @@
-<p align="center">
-<img src="https://raw.githubusercontent.com/filegator/filegator/master/dist/img/logo.svg">
-</p>
-
-<p align="center">
-<a href="https://demo.filegator.io"><img src="https://img.shields.io/badge/Live-Demo-brightgreen.svg?style=flat-square" alt="Live demo"></a>
-<a href="https://github.com/filegator/filegator/actions"><img src="https://github.com/filegator/filegator/workflows/PHP/badge.svg?branch=master" alt="Build Status PHP master"></a>
-  <a href="https://github.com/filegator/filegator/actions"><img src="https://github.com/filegator/filegator/workflows/Node/badge.svg?branch=master" alt="Build Status Node master"></a>
-<a href="https://codecov.io/gh/filegator/filegator"><img src="https://codecov.io/gh/filegator/filegator/branch/master/graph/badge.svg" alt="Code Coverage"></a>
-<a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License"></a>
-  </p>
+# FOXTROTT
 
 
-## FileGator - Powerful Multi-User File Manager
 
-FileGator is a free, open-source, self-hosted web application for managing files and folders.
+## Getting started
 
-You can manage files inside your local repository folder (on your server's hard drive) or connect to other storage adapters (see below).
+To make it easy for you to get started with GitLab, here's a list of recommended next steps.
 
-FileGator has multi-user support so you can have admins and other users managing files with different access permissions, roles and home folders.
+Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
 
-All basic file operations are supported: copy, move, rename, edit, create, delete, preview, zip, unzip, download, upload.
+## Add your files
 
-If allowed, users can download multiple files or folders at once.
+- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
+- [ ] [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
 
-File upload supports drag&drop, progress bar, pause and resume. Upload is chunked so you should be able to upload large files regardless of your server configuration.
-
-<p align="center">
-<a href="https://demo.filegator.io"><img src="https://filegator.io/img/animated.gif" alt="Screenshot"></a>
-</p>
-
-
-## Sponsors & Backers
-FileGator is a free, open-source project. It's an independent project with its ongoing development made possible entirely thanks to the support by these awesome [backers](https://github.com/filegator/filegator/blob/master/BACKERS.md) and sponsors:
-
-<table align="center">
-  <tbody>
-    <tr>
-      <td align="center" valign="middle">
-        <a href="https://www.hostinger.com" target="_blank">
-          <img title="Hostinger" width="177px" src="https://filegator.io/img/hstngr.png">
-        </a>
-      </td>
-      <td align="center" valign="middle">
-        <a href="https://www.linkpreview.net/?utm_campaign=Sponsored%20GitHub%20FileGator" target="_blank">
-          <img title="Preview Web Links with our Free API service. Get JSON Response for any URL" width="200px" src="https://www.linkpreview.net/images/logo-dark.png">
-        </a>
-      </td>
-      <td align="center" valign="middle">
-        <a href="https://correctme.app/?utm_campaign=Sponsored%20GitHub%20FileGator" target="_blank">
-          <img title="Free Online Grammar and Spell Checker" width="177px" src="https://correctme.app/logo.png">
-        </a>
-      </td>
-      <td align="center" valign="middle">
-        <a href="https://interactive32.com/?utm_campaign=Sponsored%20GitHub%20FileGator" target="_blank">
-          <img title="Modern approach to software development" width="177px" src="https://interactive32.com/images/logo.png">
-        </a>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-## Typical use cases
-- share a folder with colleagues, your team, friends or family
-- give students access to upload their work
-- allow workers to upload field data / docs / images
-- use as cloud backup
-- manage cdn with multiple people
-- use as ftp/sftp replacement
-- manage s3 or other 3rd party cloud storage
-- use to quickly zip and download remote files
-
-
-## Documentation
-Check out the official [documentation](https://docs.filegator.io/) on how to download, [install](https://docs.filegator.io/install.html) and use FileGator.
-
-
-## Features & Goals
-- Multiple storage adapters (Local, FTP, Amazon S3, Dropbox, DO Spaces, Azure Blob and many others via [Flysystem](https://github.com/thephpleague/flysystem))
-- Multiple auth adapters with roles and permissions (Store users in json file, database or use WordPress)
-- Multiple session adapters (Native File, Pdo, Redis, MongoDB, Memcached and others via [Symfony](https://github.com/symfony/symfony/tree/4.4/src/Symfony/Component/HttpFoundation/Session/Storage/Handler))
-- Single page front-end (built with [Vuejs](https://github.com/vuejs/vue), [Bulma](https://github.com/jgthms/bulma) and [Buefy](https://github.com/buefy/buefy))
-- Chunked uploads (built with [Resumable.js](https://github.com/23/resumable.js))
-- Zip and bulk download support
-- Highly extensible, decoupled and tested code
-- No database required
-
-## Limitations
-- Symlinks are not supported by the underlying [Flysystem](https://flysystem.thephpleague.com/v1/docs/adapter/local/)
-- File ownership is not supported (chown)
-- Too many files in the same directory can negatively impact performance
-
-## Docker
-Check out [the official docker image](https://hub.docker.com/r/filegator/filegator) with instructions on how to use it
-
-Docker quick start:
 ```
-docker run --rm -p 8080:8080 filegator/filegator
-visit: http://127.0.0.1:8080 login as admin/admin123
+cd existing_repo
+git remote add origin https://git-okt.sed.inf.szte.hu/softwaretesting2026/enlab/foxtrott.git
+git branch -M main
+git push -uf origin main
 ```
 
-## Other installation methods
-Sponsored or community-contributed installation methods for various platforms:
+## Integrate with your tools
 
-- **[One-click deployment](https://www.hostg.xyz/SHK2W)** provided by [Hostinger](https://hostinger.com). No technical setup or manual server configuration is required.                                      
-- **[Deploy with Easypanel](https://easypanel.io/templates/filegator)**, a self-hosted Docker deployment platform.
+- [ ] [Set up project integrations](https://git-okt.sed.inf.szte.hu/softwaretesting2026/enlab/foxtrott/-/settings/integrations)
 
-Please note that this section may contain affiliate links. We may earn a commission at no extra cost to you, which helps support FileGator and its development.
+## Collaborate with your team
 
+- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
+- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
+- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
+- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
+- [ ] [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
 
-## Show your support
+## Test and Deploy
 
-Please ⭐️ this repository if this project helped you!
+Use the built-in continuous integration in GitLab.
 
-## Security
+- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/)
+- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
+- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
+- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
+- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
 
-If you discover a security vulnerability, please report it privately via GitHub Security Advisories instead of using the public issue tracker:
+***
 
-https://github.com/filegator/filegator/security/advisories
+# Editing this README
+
+When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+
+## Suggestions for a good README
+
+Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+
+## Name
+Choose a self-explaining name for your project.
+
+## Description
+Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+
+## Badges
+On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+
+## Visuals
+Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+
+## Installation
+Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+
+## Usage
+Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+
+## Support
+Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+
+## Roadmap
+If you have ideas for releases in the future, it is a good idea to list them in the README.
+
+## Contributing
+State if you are open to contributions and what your requirements are for accepting them.
+
+For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+
+You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+
+## Authors and acknowledgment
+Show your appreciation to those who have contributed to the project.
 
 ## License
+For open source projects, say how it is licensed.
 
-Copyright (c) 2019 [Milos Stojanovic](https://github.com/alcalbg).
-
-This project is MIT licensed.
+## Project status
+If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.

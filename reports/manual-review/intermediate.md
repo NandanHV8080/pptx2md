@@ -8,7 +8,7 @@ Test type	TT-5 Manual code review and cross-check of tool findings
 
 1. Method
 
-Checklist-based review (test plan 2.8.1) of the three modules with the most tool findings: outputter.py, parser.py and multi_column.py. They hold 72% of the pylint findings, 100 of the 110 mypy errors and all 5 complexity hotspots. Checklist: meaningful names; short functions doing one thing; no unused code or imports; errors handled (no bare except); no hard-coded paths or secrets; no eval, exec or unsafe subprocess; docstrings where needed. Only what is visible in the code was recorded. types.py and entry.py were not reviewed in full; targeted searches in them were used to confirm the findings that depend on them. Line numbers were counted in the files and cross-checked against the line numbers of the pylint, mypy, radon and bandit outputs.
+Checklist-based review (test plan 2.8.1) of the three modules with the most tool findings: outputter.py, parser.py and multi_column.py. They hold 72% of the pylint findings, 103 of the 110 mypy errors and all 5 complexity hotspots. Checklist: meaningful names; short functions doing one thing; no unused code or imports; errors handled (no bare except); no hard-coded paths or secrets; no eval, exec or unsafe subprocess; docstrings where needed. Only what is visible in the code was recorded. types.py and entry.py were not reviewed in full; targeted searches in them were used to confirm the findings that depend on them. Line numbers were counted in the files and cross-checked against the line numbers of the pylint, mypy, radon and bandit outputs.
 
 
 

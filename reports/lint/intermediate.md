@@ -1,4 +1,4 @@
-Intermediate section: Lint
+﻿Intermediate section: Lint
 Field	Value
 Author	Nandan Hanumanthappa Veena
 Operating system	Windows
@@ -100,3 +100,4 @@ Write recommendations (fix the raised tuples and the Image name clash, replace b
 6. Effort so far
 Issue	Estimate	Actual so far
 Lint: first analysis run	6 h
+

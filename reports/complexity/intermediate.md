@@ -1,4 +1,4 @@
-Intermediate section: Complexity and duplication
+﻿Intermediate section: Complexity and duplication
 Field	Value
 Author	Xia Xiaoxue
 Operating system	Windows
@@ -118,3 +118,4 @@ Write recommendations (split Formatter.output, move the shared loop into a helpe
 6. Effort so far
 Issue	Estimate	Actual so far
 Complexity: first analysis run	6 h	<6> h
+

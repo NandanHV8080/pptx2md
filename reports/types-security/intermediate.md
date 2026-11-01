@@ -1,4 +1,4 @@
-Intermediate section: Types and security
+﻿Intermediate section: Types and security
 Field	Value
 Author	Wang Yujie
 Operating system	Windows
@@ -114,3 +114,4 @@ Write recommendations (correct the Presentation annotation, type the formatter v
 6. Effort so far
 Issue	Estimate	Actual so far
 Types and security: first analysis run	8 h	<5> h
+

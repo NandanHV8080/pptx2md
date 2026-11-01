@@ -1,0 +1,8 @@
+﻿pptx2md\multi_column.py
+    F 146:0 assign_shapes - C (16)
+pptx2md\outputter.py
+    M 33:4 Formatter.output - D (27)
+    M 300:4 QuartoFormatter.output - C (12)
+pptx2md\parser.py
+    F 210:0 process_shapes - C (14)
+    F 241:0 parse - C (12)

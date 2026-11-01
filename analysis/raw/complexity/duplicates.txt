@@ -1,0 +1,16 @@
+﻿************* Module pptx2md.__main__
+pptx2md\__main__.py:1:0: R0801: Similar lines in 2 files
+==pptx2md.multi_column:[110:118]
+==pptx2md.parser:[197:205]
+    res = []
+    for shape in shapes:
+        try:
+            if shape.shape_type == MSO_SHAPE_TYPE.GROUP:
+                res.extend(ungroup_shapes(shape.shapes))
+            else:
+                res.append(shape)
+        except Exception as e: (duplicate-code)
+
+------------------------------------------------------------------
+Your code has been rated at 9.99/10 (previous run: 6.94/10, +3.05)
+

@@ -1,0 +1,452 @@
+﻿************* Module pptx2md
+pptx2md\__init__.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+************* Module pptx2md.entry
+pptx2md\entry.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+pptx2md\entry.py:17:0: R0402: Use 'from pptx2md import outputter' instead (consider-using-from-import)
+pptx2md\entry.py:25:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\entry.py:36:13: W1514: Using open without explicitly specifying an encoding (unspecified-encoding)
+pptx2md\entry.py:38:8: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
+pptx2md\entry.py:51:4: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
+************* Module pptx2md.image
+pptx2md\image.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+pptx2md\image.py:33:4: E0401: Unable to import 'wand.image' (import-error)
+pptx2md\image.py:33:4: C0415: Import outside toplevel (wand.image.Image) (import-outside-toplevel)
+************* Module pptx2md.log
+pptx2md\log.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+pptx2md\log.py:21:0: C0115: Missing class docstring (missing-class-docstring)
+pptx2md\log.py:28:15: W0718: Catching too general exception Exception (broad-exception-caught)
+pptx2md\log.py:32:0: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module pptx2md.multi_column
+pptx2md\multi_column.py:37:0: C0301: Line too long (104/100) (line-too-long)
+pptx2md\multi_column.py:38:0: C0301: Line too long (103/100) (line-too-long)
+pptx2md\multi_column.py:43:0: C0325: Unnecessary parens after 'return' keyword (superfluous-parens)
+pptx2md\multi_column.py:48:0: C0325: Unnecessary parens after 'return' keyword (superfluous-parens)
+pptx2md\multi_column.py:54:0: C0325: Unnecessary parens after 'return' keyword (superfluous-parens)
+pptx2md\multi_column.py:61:0: C0325: Unnecessary parens after 'return' keyword (superfluous-parens)
+pptx2md\multi_column.py:96:0: C0325: Unnecessary parens after 'return' keyword (superfluous-parens)
+pptx2md\multi_column.py:99:0: C0325: Unnecessary parens after 'return' keyword (superfluous-parens)
+pptx2md\multi_column.py:102:0: C0325: Unnecessary parens after 'return' keyword (superfluous-parens)
+pptx2md\multi_column.py:107:0: C0325: Unnecessary parens after 'return' keyword (superfluous-parens)
+pptx2md\multi_column.py:158:0: C0325: Unnecessary parens after 'return' keyword (superfluous-parens)
+pptx2md\multi_column.py:188:0: C0301: Line too long (108/100) (line-too-long)
+pptx2md\multi_column.py:205:0: C0301: Line too long (104/100) (line-too-long)
+pptx2md\multi_column.py:207:0: C0325: Unnecessary parens after 'return' keyword (superfluous-parens)
+pptx2md\multi_column.py:210:0: C0301: Line too long (114/100) (line-too-long)
+pptx2md\multi_column.py:236:0: C0301: Line too long (106/100) (line-too-long)
+pptx2md\multi_column.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+pptx2md\multi_column.py:31:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\multi_column.py:35:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\multi_column.py:41:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\multi_column.py:46:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\multi_column.py:51:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\multi_column.py:51:0: R0913: Too many arguments (7/5) (too-many-arguments)
+pptx2md\multi_column.py:51:0: R0917: Too many positional arguments (7/5) (too-many-positional-arguments)
+pptx2md\multi_column.py:57:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\multi_column.py:64:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\multi_column.py:64:0: R0914: Too many local variables (16/15) (too-many-locals)
+pptx2md\multi_column.py:74:4: W0702: No exception type(s) specified (bare-except)
+pptx2md\multi_column.py:79:4: W0702: No exception type(s) specified (bare-except)
+pptx2md\multi_column.py:84:4: W0702: No exception type(s) specified (bare-except)
+pptx2md\multi_column.py:92:10: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+pptx2md\multi_column.py:94:4: R1705: Unnecessary "elif" after "return", replace only that "elif" with "if" (no-else-return)
+pptx2md\multi_column.py:106:14: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+pptx2md\multi_column.py:73:17: W0612: Unused variable 'cov1' (unused-variable)
+pptx2md\multi_column.py:78:17: W0612: Unused variable 'cov2' (unused-variable)
+pptx2md\multi_column.py:83:17: W0612: Unused variable 'cov3' (unused-variable)
+pptx2md\multi_column.py:110:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\multi_column.py:118:15: W0718: Catching too general exception Exception (broad-exception-caught)
+pptx2md\multi_column.py:123:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\multi_column.py:125:4: R1705: Unnecessary "else" after "return", remove the "else" and de-indent the code inside it (no-else-return)
+pptx2md\multi_column.py:126:17: R1734: Consider using [] instead of list() (use-list-literal)
+pptx2md\multi_column.py:127:20: R1734: Consider using [] instead of list() (use-list-literal)
+pptx2md\multi_column.py:132:30: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+pptx2md\multi_column.py:146:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\multi_column.py:146:0: R0914: Too many local variables (17/15) (too-many-locals)
+pptx2md\multi_column.py:148:33: R1734: Consider using [] instead of list() (use-list-literal)
+pptx2md\multi_column.py:148:53: R1734: Consider using [] instead of list() (use-list-literal)
+pptx2md\multi_column.py:148:73: R1734: Consider using [] instead of list() (use-list-literal)
+pptx2md\multi_column.py:148:93: R1734: Consider using [] instead of list() (use-list-literal)
+pptx2md\multi_column.py:152:10: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+pptx2md\multi_column.py:154:4: R1705: Unnecessary "elif" after "return", replace only that "elif" with "if" (no-else-return)
+pptx2md\multi_column.py:166:8: E0702: Raising tuple while only classes or instances are allowed (raising-bad-type)
+pptx2md\multi_column.py:174:26: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+pptx2md\multi_column.py:201:20: E0702: Raising tuple while only classes or instances are allowed (raising-bad-type)
+pptx2md\multi_column.py:205:16: E0702: Raising tuple while only classes or instances are allowed (raising-bad-type)
+pptx2md\multi_column.py:146:0: R0912: Too many branches (18/12) (too-many-branches)
+pptx2md\multi_column.py:210:0: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module pptx2md.outputter
+pptx2md\outputter.py:22:0: C0301: Line too long (109/100) (line-too-long)
+pptx2md\outputter.py:46:0: C0301: Line too long (119/100) (line-too-long)
+pptx2md\outputter.py:56:0: C0301: Line too long (106/100) (line-too-long)
+pptx2md\outputter.py:71:0: C0301: Line too long (116/100) (line-too-long)
+pptx2md\outputter.py:178:0: C0301: Line too long (102/100) (line-too-long)
+pptx2md\outputter.py:310:0: C0301: Line too long (119/100) (line-too-long)
+pptx2md\outputter.py:320:0: C0301: Line too long (106/100) (line-too-long)
+pptx2md\outputter.py:335:0: C0301: Line too long (116/100) (line-too-long)
+pptx2md\outputter.py:400:0: C0301: Line too long (102/100) (line-too-long)
+pptx2md\outputter.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+pptx2md\outputter.py:26:0: C0115: Missing class docstring (missing-class-docstring)
+pptx2md\outputter.py:30:21: R1732: Consider using 'with' for resource-allocating operations (consider-using-with)
+pptx2md\outputter.py:33:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:33:4: R0912: Too many branches (18/12) (too-many-branches)
+pptx2md\outputter.py:84:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:87:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:90:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:93:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:96:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:99:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:107:16: E1111: Assigning result of a function call, but 'get_escaped' returns None (assignment-from-no-return)
+pptx2md\outputter.py:110:16: E1111: Assigning result of a function call, but 'get_hyperlink' returns None (assignment-from-no-return)
+pptx2md\outputter.py:112:16: E1111: Assigning result of a function call, but 'get_accent' returns None (assignment-from-no-return)
+pptx2md\outputter.py:114:16: E1111: Assigning result of a function call, but 'get_strong' returns None (assignment-from-no-return)
+pptx2md\outputter.py:116:16: E1111: Assigning result of a function call, but 'get_colored' returns None (assignment-from-no-return)
+pptx2md\outputter.py:121:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:124:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:127:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:130:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:133:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:136:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:139:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:142:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:145:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:148:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:151:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:155:0: C0115: Missing class docstring (missing-class-docstring)
+pptx2md\outputter.py:178:24: C3001: Lambda expression assigned to a variable. Define a function using the "def" keyword instead. (unnecessary-lambda-assignment)
+pptx2md\outputter.py:190:15: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+pptx2md\outputter.py:195:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:204:0: C0115: Missing class docstring (missing-class-docstring)
+pptx2md\outputter.py:232:15: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+pptx2md\outputter.py:237:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:245:0: C0115: Missing class docstring (missing-class-docstring)
+pptx2md\outputter.py:279:15: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+pptx2md\outputter.py:284:4: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\outputter.py:293:0: C0115: Missing class docstring (missing-class-docstring)
+pptx2md\outputter.py:400:24: C3001: Lambda expression assigned to a variable. Define a function using the "def" keyword instead. (unnecessary-lambda-assignment)
+pptx2md\outputter.py:412:15: C0209: Formatting a regular string which could be an f-string (consider-using-f-string)
+pptx2md\outputter.py:417:4: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module pptx2md.parser
+pptx2md\parser.py:81:0: C0301: Line too long (116/100) (line-too-long)
+pptx2md\parser.py:82:0: C0301: Line too long (116/100) (line-too-long)
+pptx2md\parser.py:83:0: C0301: Line too long (116/100) (line-too-long)
+pptx2md\parser.py:89:0: C0301: Line too long (118/100) (line-too-long)
+pptx2md\parser.py:90:0: C0301: Line too long (118/100) (line-too-long)
+pptx2md\parser.py:123:0: C0301: Line too long (118/100) (line-too-long)
+pptx2md\parser.py:129:0: C0301: Line too long (118/100) (line-too-long)
+pptx2md\parser.py:174:0: C0301: Line too long (112/100) (line-too-long)
+pptx2md\parser.py:181:0: C0301: Line too long (112/100) (line-too-long)
+pptx2md\parser.py:183:0: C0301: Line too long (103/100) (line-too-long)
+pptx2md\parser.py:231:0: C0301: Line too long (108/100) (line-too-long)
+pptx2md\parser.py:251:0: C0301: Line too long (110/100) (line-too-long)
+pptx2md\parser.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+pptx2md\parser.py:47:0: C0103: Constant name "picture_count" doesn't conform to UPPER_CASE naming style (invalid-name)
+pptx2md\parser.py:50:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\parser.py:51:33: R1714: Consider merging these comparisons with 'in' by using 'shape.placeholder_format.type in (PP_PLACEHOLDER.TITLE, PP_PLACEHOLDER.SUBTITLE, PP_PLACEHOLDER.VERTICAL_TITLE, PP_PLACEHOLDER.CENTER_TITLE)'. Use a set instead if elements are hashable. (consider-using-in)
+pptx2md\parser.py:59:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\parser.py:68:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\parser.py:78:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\parser.py:79:7: R0916: Too many boolean expressions in if statement (9/5) (too-many-boolean-expressions)
+pptx2md\parser.py:81:9: R1714: Consider merging these comparisons with 'in' by using 'font.color.theme_color in (MSO_THEME_COLOR.ACCENT_1, MSO_THEME_COLOR.ACCENT_2, MSO_THEME_COLOR.ACCENT_3, MSO_THEME_COLOR.ACCENT_4, MSO_THEME_COLOR.ACCENT_5, MSO_THEME_COLOR.ACCENT_6)'. Use a set instead if elements are hashable. (consider-using-in)
+pptx2md\parser.py:88:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\parser.py:89:67: R1714: Consider merging these comparisons with 'in' by using 'font.color.theme_color in (MSO_THEME_COLOR.DARK_1, MSO_THEME_COLOR.DARK_2)'. Use a set instead if elements are hashable. (consider-using-in)
+pptx2md\parser.py:95:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\parser.py:104:8: W0702: No exception type(s) specified (bare-except)
+pptx2md\parser.py:116:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\parser.py:120:8: R1705: Unnecessary "else" after "return", remove the "else" and de-indent the code inside it (no-else-return)
+pptx2md\parser.py:123:12: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
+pptx2md\parser.py:129:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\parser.py:129:24: W0613: Unused argument 'config' (unused-argument)
+pptx2md\parser.py:129:57: W0613: Unused argument 'slide_idx' (unused-argument)
+pptx2md\parser.py:147:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\parser.py:176:12: W0621: Redefining name 'Image' from outer scope (line 23) (redefined-outer-name)
+pptx2md\parser.py:151:4: W0603: Using the global statement (global-statement)
+pptx2md\parser.py:182:11: W0718: Catching too general exception Exception (broad-exception-caught)
+pptx2md\parser.py:175:15: W0718: Catching too general exception Exception (broad-exception-caught)
+pptx2md\parser.py:173:12: E0601: Using variable 'Image' before assignment (used-before-assignment)
+pptx2md\parser.py:176:12: E0401: Unable to import 'wand.image' (import-error)
+pptx2md\parser.py:176:12: W0404: Reimport 'Image' (imported line 23) (reimported)
+pptx2md\parser.py:176:12: C0415: Import outside toplevel (wand.image.Image) (import-outside-toplevel)
+pptx2md\parser.py:180:12: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
+pptx2md\parser.py:183:8: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
+pptx2md\parser.py:187:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\parser.py:187:18: W0613: Unused argument 'config' (unused-argument)
+pptx2md\parser.py:187:51: W0613: Unused argument 'slide_idx' (unused-argument)
+pptx2md\parser.py:197:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\parser.py:205:15: W0718: Catching too general exception Exception (broad-exception-caught)
+pptx2md\parser.py:206:12: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
+pptx2md\parser.py:210:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\parser.py:223:16: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
+pptx2md\parser.py:235:12: W0702: No exception type(s) specified (bare-except)
+pptx2md\parser.py:241:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\parser.py:250:8: W0702: No exception type(s) specified (bare-except)
+pptx2md\parser.py:257:12: W0702: No exception type(s) specified (bare-except)
+pptx2md\parser.py:23:0: W0611: Unused Image imported from PIL (unused-import)
+************* Module pptx2md.types
+pptx2md\types.py:82:0: C0301: Line too long (104/100) (line-too-long)
+pptx2md\types.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+pptx2md\types.py:85:0: C0115: Missing class docstring (missing-class-docstring)
+pptx2md\types.py:86:4: C0103: Class constant name "Title" doesn't conform to UPPER_CASE naming style (invalid-name)
+pptx2md\types.py:87:4: C0103: Class constant name "ListItem" doesn't conform to UPPER_CASE naming style (invalid-name)
+pptx2md\types.py:88:4: C0103: Class constant name "Paragraph" doesn't conform to UPPER_CASE naming style (invalid-name)
+pptx2md\types.py:89:4: C0103: Class constant name "Image" doesn't conform to UPPER_CASE naming style (invalid-name)
+pptx2md\types.py:90:4: C0103: Class constant name "Table" doesn't conform to UPPER_CASE naming style (invalid-name)
+pptx2md\types.py:93:0: C0115: Missing class docstring (missing-class-docstring)
+pptx2md\types.py:100:0: C0115: Missing class docstring (missing-class-docstring)
+pptx2md\types.py:105:0: C0115: Missing class docstring (missing-class-docstring)
+pptx2md\types.py:112:0: C0115: Missing class docstring (missing-class-docstring)
+pptx2md\types.py:118:0: C0115: Missing class docstring (missing-class-docstring)
+pptx2md\types.py:124:0: C0115: Missing class docstring (missing-class-docstring)
+pptx2md\types.py:130:0: C0115: Missing class docstring (missing-class-docstring)
+pptx2md\types.py:135:0: C0115: Missing class docstring (missing-class-docstring)
+pptx2md\types.py:143:0: C0115: Missing class docstring (missing-class-docstring)
+pptx2md\types.py:151:0: C0115: Missing class docstring (missing-class-docstring)
+pptx2md\types.py:152:4: C0103: Class constant name "MultiColumn" doesn't conform to UPPER_CASE naming style (invalid-name)
+pptx2md\types.py:153:4: C0103: Class constant name "General" doesn't conform to UPPER_CASE naming style (invalid-name)
+pptx2md\types.py:156:0: C0115: Missing class docstring (missing-class-docstring)
+pptx2md\types.py:163:0: C0115: Missing class docstring (missing-class-docstring)
+pptx2md\types.py:172:0: C0115: Missing class docstring (missing-class-docstring)
+************* Module pptx2md.utils
+pptx2md\utils.py:64:0: C0301: Line too long (111/100) (line-too-long)
+pptx2md\utils.py:72:0: C0301: Line too long (118/100) (line-too-long)
+pptx2md\utils.py:75:0: C0301: Line too long (105/100) (line-too-long)
+pptx2md\utils.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+pptx2md\utils.py:28:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\utils.py:39:12: W1514: Using open without explicitly specifying an encoding (unspecified-encoding)
+pptx2md\utils.py:39:12: R1732: Consider using 'with' for resource-allocating operations (consider-using-with)
+pptx2md\utils.py:56:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\utils.py:58:8: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
+pptx2md\utils.py:59:8: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
+pptx2md\utils.py:68:16: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
+pptx2md\utils.py:73:16: W0707: Consider explicitly re-raising using 'except Exception as exc' and 'raise err from exc' (raise-missing-from)
+pptx2md\utils.py:80:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\utils.py:99:0: C0116: Missing function or method docstring (missing-function-docstring)
+************* Module pptx2md.__main__
+pptx2md\__main__.py:38:0: C0301: Line too long (102/100) (line-too-long)
+pptx2md\__main__.py:42:0: C0301: Line too long (102/100) (line-too-long)
+pptx2md\__main__.py:43:0: C0301: Line too long (102/100) (line-too-long)
+pptx2md\__main__.py:44:0: C0301: Line too long (112/100) (line-too-long)
+pptx2md\__main__.py:45:0: C0301: Line too long (106/100) (line-too-long)
+pptx2md\__main__.py:47:0: C0301: Line too long (113/100) (line-too-long)
+pptx2md\__main__.py:52:0: C0301: Line too long (101/100) (line-too-long)
+pptx2md\__main__.py:56:0: C0301: Line too long (110/100) (line-too-long)
+pptx2md\__main__.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+pptx2md\__main__.py:27:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\__main__.py:87:0: C0116: Missing function or method docstring (missing-function-docstring)
+pptx2md\__main__.py:1:0: R0801: Similar lines in 2 files
+==pptx2md.multi_column:[110:118]
+==pptx2md.parser:[197:205]
+    res = []
+    for shape in shapes:
+        try:
+            if shape.shape_type == MSO_SHAPE_TYPE.GROUP:
+                res.extend(ungroup_shapes(shape.shapes))
+            else:
+                res.append(shape)
+        except Exception as e: (duplicate-code)
+
+
+Report
+======
+880 statements analysed.
+
+Statistics by type
+------------------
+
++---------+-------+-----------+-----------+------------+---------+
+|type     |number |old number |difference |%documented |%badname |
++=========+=======+===========+===========+============+=========+
+|module   |10     |NC         |NC         |0.00        |0.00     |
++---------+-------+-----------+-----------+------------+---------+
+|class    |21     |NC         |NC         |4.76        |0.00     |
++---------+-------+-----------+-----------+------------+---------+
+|method   |68     |NC         |NC         |67.65       |0.00     |
++---------+-------+-----------+-----------+------------+---------+
+|function |34     |NC         |NC         |5.88        |0.00     |
++---------+-------+-----------+-----------+------------+---------+
+
+
+
+External dependencies
+---------------------
+::
+
+    PIL 
+      \-Image (pptx2md.parser)
+    numpy (pptx2md.multi_column)
+    pptx (pptx2md.multi_column)
+      \-Presentation (pptx2md.multi_column,pptx2md.parser,pptx2md.utils)
+      \-enum 
+      | \-dml (pptx2md.parser)
+      | \-shapes (pptx2md.multi_column,pptx2md.parser)
+      \-util (pptx2md.multi_column)
+    pydantic (pptx2md.types)
+    rapidfuzz 
+      \-fuzz (pptx2md.outputter)
+      \-process (pptx2md.parser)
+    scipy 
+      \-optimize (pptx2md.multi_column)
+    tqdm (pptx2md.log,pptx2md.parser)
+
+
+
+1490 lines have been analyzed
+
+Raw metrics
+-----------
+
++----------+-------+------+---------+-----------+
+|type      |number |%     |previous |difference |
++==========+=======+======+=========+===========+
+|code      |1000   |67.11 |NC       |NC         |
++----------+-------+------+---------+-----------+
+|docstring |27     |1.81  |NC       |NC         |
++----------+-------+------+---------+-----------+
+|comment   |155    |10.40 |NC       |NC         |
++----------+-------+------+---------+-----------+
+|empty     |308    |20.67 |NC       |NC         |
++----------+-------+------+---------+-----------+
+
+
+
+Duplication
+-----------
+
++-------------------------+------+---------+-----------+
+|                         |now   |previous |difference |
++=========================+======+=========+===========+
+|nb duplicated lines      |0     |NC       |NC         |
++-------------------------+------+---------+-----------+
+|percent duplicated lines |0.000 |NC       |NC         |
++-------------------------+------+---------+-----------+
+
+
+
+Messages by category
+--------------------
+
++-----------+-------+---------+-----------+
+|type       |number |previous |difference |
++===========+=======+=========+===========+
+|convention |154    |NC       |NC         |
++-----------+-------+---------+-----------+
+|refactor   |24     |NC       |NC         |
++-----------+-------+---------+-----------+
+|warning    |36     |NC       |NC         |
++-----------+-------+---------+-----------+
+|error      |11     |NC       |NC         |
++-----------+-------+---------+-----------+
+
+
+
+% errors / warnings by module
+-----------------------------
+
++---------------------+------+--------+---------+-----------+
+|module               |error |warning |refactor |convention |
++=====================+======+========+=========+===========+
+|pptx2md.outputter    |45.45 |0.00    |8.33     |27.92      |
++---------------------+------+--------+---------+-----------+
+|pptx2md.multi_column |27.27 |19.44   |58.33    |21.43      |
++---------------------+------+--------+---------+-----------+
+|pptx2md.parser       |18.18 |55.56   |20.83    |18.18      |
++---------------------+------+--------+---------+-----------+
+|pptx2md.image        |9.09  |0.00    |0.00     |1.30       |
++---------------------+------+--------+---------+-----------+
+|pptx2md.utils        |0.00  |13.89   |4.17     |5.19       |
++---------------------+------+--------+---------+-----------+
+|pptx2md.entry        |0.00  |8.33    |4.17     |1.30       |
++---------------------+------+--------+---------+-----------+
+|pptx2md.log          |0.00  |2.78    |0.00     |1.95       |
++---------------------+------+--------+---------+-----------+
+|pptx2md.__main__     |0.00  |0.00    |4.17     |7.14       |
++---------------------+------+--------+---------+-----------+
+|pptx2md.types        |0.00  |0.00    |0.00     |14.94      |
++---------------------+------+--------+---------+-----------+
+|pptx2md              |0.00  |0.00    |0.00     |0.65       |
++---------------------+------+--------+---------+-----------+
+
+
+
+Messages
+--------
+
++------------------------------+------------+
+|message id                    |occurrences |
++==============================+============+
+|missing-function-docstring    |54          |
++------------------------------+------------+
+|line-too-long                 |39          |
++------------------------------+------------+
+|missing-class-docstring       |20          |
++------------------------------+------------+
+|superfluous-parens            |10          |
++------------------------------+------------+
+|missing-module-docstring      |10          |
++------------------------------+------------+
+|logging-fstring-interpolation |10          |
++------------------------------+------------+
+|consider-using-f-string       |9           |
++------------------------------+------------+
+|invalid-name                  |8           |
++------------------------------+------------+
+|bare-except                   |7           |
++------------------------------+------------+
+|use-list-literal              |6           |
++------------------------------+------------+
+|broad-exception-caught        |5           |
++------------------------------+------------+
+|assignment-from-no-return     |5           |
++------------------------------+------------+
+|unused-argument               |4           |
++------------------------------+------------+
+|no-else-return                |4           |
++------------------------------+------------+
+|unused-variable               |3           |
++------------------------------+------------+
+|raising-bad-type              |3           |
++------------------------------+------------+
+|consider-using-in             |3           |
++------------------------------+------------+
+|unspecified-encoding          |2           |
++------------------------------+------------+
+|unnecessary-lambda-assignment |2           |
++------------------------------+------------+
+|too-many-locals               |2           |
++------------------------------+------------+
+|too-many-branches             |2           |
++------------------------------+------------+
+|import-outside-toplevel       |2           |
++------------------------------+------------+
+|import-error                  |2           |
++------------------------------+------------+
+|consider-using-with           |2           |
++------------------------------+------------+
+|used-before-assignment        |1           |
++------------------------------+------------+
+|unused-import                 |1           |
++------------------------------+------------+
+|too-many-positional-arguments |1           |
++------------------------------+------------+
+|too-many-boolean-expressions  |1           |
++------------------------------+------------+
+|too-many-arguments            |1           |
++------------------------------+------------+
+|reimported                    |1           |
++------------------------------+------------+
+|redefined-outer-name          |1           |
++------------------------------+------------+
+|raise-missing-from            |1           |
++------------------------------+------------+
+|global-statement              |1           |
++------------------------------+------------+
+|duplicate-code                |1           |
++------------------------------+------------+
+|consider-using-from-import    |1           |
++------------------------------+------------+
+
+
+
+
+-----------------------------------
+Your code has been rated at 6.94/10
+

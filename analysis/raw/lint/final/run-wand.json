@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-10T12:30:11.222359+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "commit": "a6061e5218c7cd9518cb9d8f992afc8b442f1927",
+  "source_commit": "aef7428e58b889ae608cbc12a7479a13c50e9c11",
+  "runs": [
+    {
+      "name": "pylint-wand",
+      "command": [
+        "E:\\Study_Read\\College\\ThirdSem\\Software_Testing\\foxtrott\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pylint",
+        "--reports=y",
+        "--persistent=n",
+        "pptx2md"
+      ],
+      "exit_code": 30,
+      "usable": true
+    }
+  ],
+  "versions": {
+    "pylint": "4.1.3"
+  }
+}

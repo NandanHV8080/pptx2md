@@ -1,0 +1,2 @@
+# M4 types/security configurations
+Compare mypy default and --strict; compare strict to strict with --disable-error-code=import-untyped and --disable-error-code=import-not-found. External diagnostics are hidden only in the comparison run; retain full strict evidence. Bandit default versus -ll -iii (medium+ severity and high confidence); the baseline B110 is Low/High so disappears in focused output by design, not by repair. Never infer absence of vulnerabilities from a filter.

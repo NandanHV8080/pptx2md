@@ -1,0 +1,2 @@
+# M4 lint configurations
+Default output remains the baseline. Compare --max-line-length=120 against the default 100 (Pylint) / 79 (Flake8), justified by tool.yapf.column_limit and tool.isort.line_length in pyproject.toml. Pylint --disable=all --enable=E,W,F and Flake8 --select=E722,E731,E9,F are focused views, not replacements. Use the same environment for all first runs; install optional Wand separately and run --variant wand. Capture package versions in both phases. No source suppressions.

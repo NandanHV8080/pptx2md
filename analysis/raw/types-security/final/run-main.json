@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-10T12:42:17.972056+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "commit": "b5981add96bf62b9c8608bd392f31d3ece467a6d",
+  "source_commit": "aef7428e58b889ae608cbc12a7479a13c50e9c11",
+  "runs": [
+    {
+      "name": "mypy-default",
+      "command": [
+        "E:\\Study_Read\\College\\ThirdSem\\Software_Testing\\foxtrott\\.venv\\Scripts\\python.exe",
+        "-m",
+        "mypy",
+        "--no-incremental",
+        "--show-error-codes",
+        "pptx2md"
+      ],
+      "exit_code": 1,
+      "usable": true
+    },
+    {
+      "name": "mypy-strict",
+      "command": [
+        "E:\\Study_Read\\College\\ThirdSem\\Software_Testing\\foxtrott\\.venv\\Scripts\\python.exe",
+        "-m",
+        "mypy",
+        "--no-incremental",
+        "--show-error-codes",
+        "--strict",
+        "pptx2md"
+      ],
+      "exit_code": 1,
+      "usable": true
+    },
+    {
+      "name": "mypy-strict-filtered",
+      "command": [
+        "E:\\Study_Read\\College\\ThirdSem\\Software_Testing\\foxtrott\\.venv\\Scripts\\python.exe",
+        "-m",
+        "mypy",
+        "--no-incremental",
+        "--show-error-codes",
+        "--strict",
+        "--disable-error-code=import-untyped",
+        "--disable-error-code=import-not-found",
+        "pptx2md"
+      ],
+      "exit_code": 1,
+      "usable": true
+    },
+    {
+      "name": "bandit-default",
+      "command": [
+        "E:\\Study_Read\\College\\ThirdSem\\Software_Testing\\foxtrott\\.venv\\Scripts\\python.exe",
+        "-m",
+        "bandit",
+        "-r",
+        "pptx2md",
+        "-f",
+        "json"
+      ],
+      "exit_code": 1,
+      "usable": true
+    },
+    {
+      "name": "bandit-focused",
+      "command": [
+        "E:\\Study_Read\\College\\ThirdSem\\Software_Testing\\foxtrott\\.venv\\Scripts\\python.exe",
+        "-m",
+        "bandit",
+        "-r",
+        "pptx2md",
+        "-ll",
+        "-iii",
+        "-f",
+        "json"
+      ],
+      "exit_code": 0,
+      "usable": true
+    }
+  ],
+  "versions": {
+    "bandit": "1.9.4",
+    "mypy": "2.4.1"
+  }
+}

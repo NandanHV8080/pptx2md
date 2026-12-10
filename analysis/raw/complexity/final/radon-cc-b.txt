@@ -1,0 +1,21 @@
+pptx2md\entry.py
+    F 25:0 convert - B (6)
+pptx2md\multi_column.py
+    F 146:0 assign_shapes - C (16)
+    F 123:0 is_two_column_text - B (8)
+    F 64:0 fit_column_model - B (7)
+pptx2md\outputter.py
+    M 33:4 Formatter.output - D (27)
+    M 300:4 QuartoFormatter.output - C (12)
+    M 99:4 Formatter.get_formatted_runs - B (9)
+pptx2md\parser.py
+    F 210:0 process_shapes - C (14)
+    F 241:0 parse - C (12)
+    F 78:0 is_accent - B (10)
+    F 95:0 get_text_runs - B (8)
+    F 50:0 is_title - B (6)
+    F 129:0 process_text_blocks - B (6)
+    F 147:0 process_picture - B (6)
+pptx2md\utils.py
+    F 28:0 fix_null_rels - B (6)
+    F 56:0 load_pptx - B (6)

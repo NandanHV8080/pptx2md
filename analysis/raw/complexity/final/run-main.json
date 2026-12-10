@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-10T12:51:05.929683+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "commit": "f02a9061ef3d388592975a60bd8d163e26d0d4e0",
+  "source_commit": "aef7428e58b889ae608cbc12a7479a13c50e9c11",
+  "runs": [
+    {
+      "name": "radon-cc",
+      "command": [
+        "E:\\Study_Read\\College\\ThirdSem\\Software_Testing\\foxtrott\\.venv\\Scripts\\python.exe",
+        "-m",
+        "radon",
+        "cc",
+        "-s",
+        "-a",
+        "pptx2md"
+      ],
+      "exit_code": 0,
+      "usable": true
+    },
+    {
+      "name": "radon-cc-b",
+      "command": [
+        "E:\\Study_Read\\College\\ThirdSem\\Software_Testing\\foxtrott\\.venv\\Scripts\\python.exe",
+        "-m",
+        "radon",
+        "cc",
+        "-s",
+        "-n",
+        "B",
+        "pptx2md"
+      ],
+      "exit_code": 0,
+      "usable": true
+    },
+    {
+      "name": "radon-cc-c",
+      "command": [
+        "E:\\Study_Read\\College\\ThirdSem\\Software_Testing\\foxtrott\\.venv\\Scripts\\python.exe",
+        "-m",
+        "radon",
+        "cc",
+        "-s",
+        "-n",
+        "C",
+        "pptx2md"
+      ],
+      "exit_code": 0,
+      "usable": true
+    },
+    {
+      "name": "radon-mi",
+      "command": [
+        "E:\\Study_Read\\College\\ThirdSem\\Software_Testing\\foxtrott\\.venv\\Scripts\\python.exe",
+        "-m",
+        "radon",
+        "mi",
+        "-s",
+        "pptx2md"
+      ],
+      "exit_code": 0,
+      "usable": true
+    },
+    {
+      "name": "radon-raw",
+      "command": [
+        "E:\\Study_Read\\College\\ThirdSem\\Software_Testing\\foxtrott\\.venv\\Scripts\\python.exe",
+        "-m",
+        "radon",
+        "raw",
+        "-s",
+        "pptx2md"
+      ],
+      "exit_code": 0,
+      "usable": true
+    },
+    {
+      "name": "duplicates-4",
+      "command": [
+        "E:\\Study_Read\\College\\ThirdSem\\Software_Testing\\foxtrott\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pylint",
+        "--persistent=n",
+        "--disable=all",
+        "--enable=duplicate-code",
+        "--min-similarity-lines=4",
+        "pptx2md"
+      ],
+      "exit_code": 8,
+      "usable": true
+    },
+    {
+      "name": "duplicates-3",
+      "command": [
+        "E:\\Study_Read\\College\\ThirdSem\\Software_Testing\\foxtrott\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pylint",
+        "--persistent=n",
+        "--disable=all",
+        "--enable=duplicate-code",
+        "--min-similarity-lines=3",
+        "pptx2md"
+      ],
+      "exit_code": 8,
+      "usable": true
+    }
+  ],
+  "versions": {
+    "pylint": "4.1.3",
+    "radon": "6.0.1"
+  }
+}

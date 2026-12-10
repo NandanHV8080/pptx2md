@@ -1,0 +1,132 @@
+pptx2md\entry.py
+    LOC: 51
+    LLOC: 27
+    SLOC: 27
+    Comments: 13
+    Single comments: 13
+    Multi: 0
+    Blank: 11
+    - Comment Stats
+        (C % L): 25%
+        (C % S): 48%
+        (C + M % L): 25%
+pptx2md\image.py
+    LOC: 37
+    LLOC: 6
+    SLOC: 5
+    Comments: 22
+    Single comments: 22
+    Multi: 3
+    Blank: 7
+    - Comment Stats
+        (C % L): 59%
+        (C % S): 440%
+        (C + M % L): 68%
+pptx2md\log.py
+    LOC: 51
+    LLOC: 24
+    SLOC: 27
+    Comments: 13
+    Single comments: 13
+    Multi: 0
+    Blank: 11
+    - Comment Stats
+        (C % L): 25%
+        (C % S): 48%
+        (C + M % L): 25%
+pptx2md\multi_column.py
+    LOC: 245
+    LLOC: 165
+    SLOC: 167
+    Comments: 19
+    Single comments: 17
+    Multi: 0
+    Blank: 61
+    - Comment Stats
+        (C % L): 8%
+        (C % S): 11%
+        (C + M % L): 8%
+pptx2md\outputter.py
+    LOC: 423
+    LLOC: 297
+    SLOC: 308
+    Comments: 21
+    Single comments: 21
+    Multi: 0
+    Blank: 94
+    - Comment Stats
+        (C % L): 5%
+        (C % S): 7%
+        (C + M % L): 5%
+pptx2md\parser.py
+    LOC: 277
+    LLOC: 195
+    SLOC: 218
+    Comments: 17
+    Single comments: 16
+    Multi: 0
+    Blank: 43
+    - Comment Stats
+        (C % L): 6%
+        (C % S): 8%
+        (C + M % L): 6%
+pptx2md\types.py
+    LOC: 173
+    LLOC: 159
+    SLOC: 84
+    Comments: 16
+    Single comments: 33
+    Multi: 0
+    Blank: 56
+    - Comment Stats
+        (C % L): 9%
+        (C % S): 19%
+        (C + M % L): 9%
+pptx2md\utils.py
+    LOC: 101
+    LLOC: 74
+    SLOC: 77
+    Comments: 13
+    Single comments: 13
+    Multi: 0
+    Blank: 11
+    - Comment Stats
+        (C % L): 13%
+        (C % S): 17%
+        (C + M % L): 13%
+pptx2md\__init__.py
+    LOC: 18
+    LLOC: 3
+    SLOC: 3
+    Comments: 13
+    Single comments: 13
+    Multi: 0
+    Blank: 2
+    - Comment Stats
+        (C % L): 72%
+        (C % S): 433%
+        (C + M % L): 72%
+pptx2md\__main__.py
+    LOC: 93
+    LLOC: 38
+    SLOC: 67
+    Comments: 14
+    Single comments: 14
+    Multi: 0
+    Blank: 12
+    - Comment Stats
+        (C % L): 15%
+        (C % S): 21%
+        (C + M % L): 15%
+** Total **
+    LOC: 1469
+    LLOC: 988
+    SLOC: 983
+    Comments: 161
+    Single comments: 175
+    Multi: 3
+    Blank: 308
+    - Comment Stats
+        (C % L): 11%
+        (C % S): 16%
+        (C + M % L): 11%

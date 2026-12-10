@@ -1,0 +1,17 @@
+﻿Criterion,Scope inspected,Evidence,AI assessment,Human reviewer,Human decision
+RC-01,"CLI/help identifiers, Gaussian names and style","MR-21, MR-24",Inspected,,Pending
+RC-02,"120-character configuration, hanging indent and whitespace",MR-24,Inspected,,Pending
+RC-03,"Missing docstrings, commented code, template defaults","MR-21, MR-24, MR-25, MR-29",Inspected,,Pending
+RC-04,Formatter methods and parser/control responsibilities,"MR-04, MR-29",Inspected,,Pending
+RC-05,"Model tags, callbacks, Path and inferred list types","MR-01, MR-02, MR-08, MR-09, MR-12, MR-14, MR-20, MR-30, MR-33, MR-34",Inspected,,Pending
+RC-06,"Optional paths, page/width bounds, title lines, numerical inputs","MR-09, MR-19, MR-23, MR-27, MR-32",Inspected,,Pending
+RC-07,"Bare handlers, invalid raises, WMF fallback","MR-03, MR-05, MR-06",Inspected,,Pending
+RC-08,"File lifecycle, temp cleanup, relative paths and state","MR-08, MR-17, MR-31, MR-32",Inspected,,Pending
+RC-09,Output escaping and hyperlink interpolation; no exploit testing,MR-18 (candidate),Inspected,,Pending
+RC-10,Cross-file and within-file repeated code,"MR-11, MR-14",Inspected,,Pending
+RC-11,"Unused helper, comments and covariance variables",MR-21,Inspected,,Pending
+RC-12,"CLI flags, format precedence and documented defaults","MR-07, MR-13, MR-19",Inspected,,Pending
+RC-13,"Optional Wand/backend, encoding and OS paths","MR-03, MR-16, MR-17, MR-32",Inspected,,Pending
+RC-14,"Callback binding, shape assignment, state and control flow","MR-01, MR-02, MR-06, MR-10, MR-22, MR-23, MR-26, MR-27, MR-31, MR-32",Inspected,,Pending
+RC-15,"Logging calls, silent exceptions, print vs logger","MR-05, MR-14, MR-15, MR-22",Inspected,,Pending
+RC-16,"README format support, API fields, license and template","MR-04, MR-07, MR-13, MR-16, MR-18, MR-24, MR-25, MR-26, MR-28",Inspected,,Pending

@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-10T12:29:03.528120+00:00",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "commit": "a6061e5218c7cd9518cb9d8f992afc8b442f1927",
+  "source_commit": "aef7428e58b889ae608cbc12a7479a13c50e9c11",
+  "runs": [
+    {
+      "name": "pylint-default",
+      "command": [
+        "E:\\Study_Read\\College\\ThirdSem\\Software_Testing\\foxtrott\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pylint",
+        "--reports=y",
+        "--persistent=n",
+        "pptx2md"
+      ],
+      "exit_code": 30,
+      "usable": true
+    },
+    {
+      "name": "pylint-120",
+      "command": [
+        "E:\\Study_Read\\College\\ThirdSem\\Software_Testing\\foxtrott\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pylint",
+        "--reports=y",
+        "--persistent=n",
+        "--max-line-length=120",
+        "pptx2md"
+      ],
+      "exit_code": 30,
+      "usable": true
+    },
+    {
+      "name": "pylint-focused",
+      "command": [
+        "E:\\Study_Read\\College\\ThirdSem\\Software_Testing\\foxtrott\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pylint",
+        "--persistent=n",
+        "--disable=all",
+        "--enable=E,W,F",
+        "pptx2md"
+      ],
+      "exit_code": 6,
+      "usable": true
+    },
+    {
+      "name": "flake8-default",
+      "command": [
+        "E:\\Study_Read\\College\\ThirdSem\\Software_Testing\\foxtrott\\.venv\\Scripts\\python.exe",
+        "-m",
+        "flake8",
+        "--count",
+        "--statistics",
+        "pptx2md"
+      ],
+      "exit_code": 1,
+      "usable": true
+    },
+    {
+      "name": "flake8-120",
+      "command": [
+        "E:\\Study_Read\\College\\ThirdSem\\Software_Testing\\foxtrott\\.venv\\Scripts\\python.exe",
+        "-m",
+        "flake8",
+        "--count",
+        "--statistics",
+        "--max-line-length=120",
+        "pptx2md"
+      ],
+      "exit_code": 1,
+      "usable": true
+    },
+    {
+      "name": "flake8-focused",
+      "command": [
+        "E:\\Study_Read\\College\\ThirdSem\\Software_Testing\\foxtrott\\.venv\\Scripts\\python.exe",
+        "-m",
+        "flake8",
+        "--count",
+        "--statistics",
+        "--select=E722,E731,E9,F",
+        "pptx2md"
+      ],
+      "exit_code": 1,
+      "usable": true
+    }
+  ],
+  "versions": {
+    "flake8": "7.5.0",
+    "pylint": "4.1.3"
+  }
+}

@@ -1,0 +1,13 @@
+pptx2md\multi_column.py:74:5: E722 do not use bare 'except'
+pptx2md\multi_column.py:79:5: E722 do not use bare 'except'
+pptx2md\multi_column.py:84:5: E722 do not use bare 'except'
+pptx2md\outputter.py:178:9: E731 do not assign a lambda expression, use a def
+pptx2md\outputter.py:400:9: E731 do not assign a lambda expression, use a def
+pptx2md\parser.py:104:9: E722 do not use bare 'except'
+pptx2md\parser.py:235:13: E722 do not use bare 'except'
+pptx2md\parser.py:250:9: E722 do not use bare 'except'
+pptx2md\parser.py:257:13: E722 do not use bare 'except'
+pptx2md\utils.py:70:13: E722 do not use bare 'except'
+8     E722 do not use bare 'except'
+2     E731 do not assign a lambda expression, use a def
+10

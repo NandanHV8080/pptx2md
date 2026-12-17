@@ -5,11 +5,11 @@
 | ID | FOXTROT-CX-2026-002 |
 | Baseline | aef7428e |
 | Assigned owner | Xia Xiaoxue |
-| Actual analyst / effort | [record actual contributor and hours] |
-| Human reviewer | [record reviewer and verification date] |
+| Actual analyst / effort | Pending team leader confirmation from GitLab records |
+| Human reviewer | Xia Xiaoxue (verified 2026-12-17) |
 | Execution date | 2026-12-10 12:51:05 UTC |
 | Execution repository commit | f02a9061ef3d388592975a60bd8d163e26d0d4e0 |
-| Status | Technical analysis complete; human sign-off and merge pending |
+| Status | Technical analysis complete; human verification by Xia Xiaoxue completed (2026-12-17); analyst/effort confirmation and merge pending |
 
 ## 1. Method and experiments
 
@@ -80,7 +80,7 @@ Grade B is not automatically a violation. Inspect process_picture and fix_null_r
 
 Both fresh R0801 outputs are byte-identical and reproduce the archived group: `multi_column.py:[110:118]` and `parser.py:[197:205]`. The displayed eight shared lines (one-based lines 111–118 and 198–205) walk shape lists, recursively flatten groups and catch exceptions. The logging behavior differs immediately after the shared portion. Low severity, genuine maintenance duplication; centralize a typed helper (1–2h). Counting both copies gives a rough 16/983 = 1.6% of SLOC, not a standardized clone-coverage metric. Pylint's duplicate-only score is not a full lint score.
 
-Independent within-file duplication: `outputter.py:46–72` vs `310–336` repeats 27 lines of element dispatch; Markdown and Quarto formatter implementations also repeat methods (`165–201`, `387–423`). These are two separate manually identified within-file duplication concerns. Pylint's cross-file duplicate check does not exhaustively detect within-file duplication. Low severity, genuine maintainability concern; extract shared methods (3–5h, overlaps hotspot repair). See MR-11 and MR-14.
+Independent within-file duplication: `outputter.py:46–72` vs `310–336` repeats 27 lines of element dispatch; Markdown and Quarto formatter implementations also repeat methods (`165–201`, `387–423`, and similarly `put_title` at `162–163`/`384–385` plus overlapping helpers in `MadokoFormatter` at `253–290`). These are two separate manually identified within-file duplication concerns. Pylint's cross-file duplicate check does not exhaustively detect within-file duplication. Low severity, genuine maintainability concern; extract shared methods (3–5h, overlaps hotspot repair). See MR-11 and MR-14.
 
 ## 5. Final experiment results
 
@@ -97,7 +97,7 @@ The lower threshold yielded no extra reported group, so retain 4 as the normal s
 
 ## 6. Triage and recommendations
 
-The working `final-triage.csv` preserves both R0801 occurrences and annotates the actual matched ranges. `hotspot-triage.csv` records the five C+ hotspots (Medium), eleven B-grade blocks (Info, screening observations), the low MI concern in outputter.py (Low), and two manual within-file duplication concerns (Low). The cross-file duplicate is Low. These categories overlap; do not sum them as unique defects. The original automated CSV is unchanged. The manual source assessment is AI-assisted; team members must validate it and record reviewer decisions.
+The working `final-triage.csv` preserves both R0801 occurrences and annotates the actual matched ranges. `hotspot-triage.csv` records the five C+ hotspots (Medium), eleven B-grade blocks (Info, screening observations), the low MI concern in outputter.py (Low), and two manual within-file duplication concerns (Low). The cross-file duplicate is Low. These categories overlap; do not sum them as unique defects. The original automated CSV is unchanged. The initial AI-assisted static assessment was verified against the raw outputs and `pptx2md` source code by Xia Xiaoxue on 2026-12-17, with reviewer decisions recorded in `final-triage.csv` and `hotspot-triage.csv`.
 
 Prioritize shared element dispatch and smaller formatter responsibilities, then shape classification, multi-column assignment and error recovery. Use a single shared ungrouping helper with consistent logging. Review lower-complexity functions when other evidence indicates correctness risk. Repair effort estimates in section 3 overlap and must not be added without estimating shared refactoring work. No source fixes or dynamic tests are part of this analysis.
 
@@ -109,4 +109,4 @@ Prioritize shared element dispatch and smaller formatter responsibilities, then 
 - Hotspot and manual metric register: `reports/complexity/hotspot-triage.csv`.
 - Historical baseline registers retained separately.
 
-Technical exit evidence: all five C+ hotspots explained, both duplicate runs reviewed, within-file duplication recorded, and recommendations and severity classifications supplied. Administrative exit conditions: confirm actual analyst, reviewer, hours, unchanged source via Git diff, and merge request. Record actual verification before closing the issue.
+Technical exit evidence: all five C+ hotspots explained, both duplicate runs reviewed, within-file duplication recorded, and recommendations and severity classifications supplied. Administrative exit conditions: human verification by Xia Xiaoxue completed on 2026-12-17; confirm actual analyst/hours from GitLab records, unchanged source via Git diff, and merge request before closing the issue.
